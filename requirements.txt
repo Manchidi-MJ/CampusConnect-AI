@@ -1,5 +1,6 @@
-google-genai
+﻿google-genai
 python-dotenv
 uvicorn
 fastapi
 websockets
+twilio
